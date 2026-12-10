@@ -1,0 +1,24 @@
+extends: substitution
+message: "Use '%s' instead of the Latin abbreviation or phrase '%s'."
+level: error
+ignorecase: true
+swap:
+  # Common abbreviations, with or without full stops.
+  '\be[.]?[ ]?g[.]?\b': for example
+  '\bi[.]?[ ]?e[.]?\b': that is
+  '\betc[.]?\b': and so on
+  '\bet[ ]+al[.]?\b': and others
+  '\bcf[.]?\b': compare
+  '\bviz[.]?\b': namely
+  '\bv(?:s)?[.]?\b': versus
+  '\bn[.]?[ ]?b[.]?\b': note
+
+  # Written-out Latin or French-derived phrases.
+  '\bexempli[ ]+gratia\b': for example
+  '\bid[ ]+est\b': that is
+  '\bet[ ]+cetera\b': and so on
+  '\bet[ ]+(?:alia|alii)\b': and others
+  '\bconfer\b': compare
+  '\bvidelicet\b': namely
+  '\bnota[ ]+bene\b': note
+  '\bvis(?:-à-|[ ]+a[ ]+)vis\b': in relation to
