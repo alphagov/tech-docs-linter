@@ -12,7 +12,7 @@ This table gives the abbreviations and corresponding phrases (and their meanings
 | i.e. /   ie / i.e                             | id est                   | Means "that is" or "in other words." Use it to clarify, rephrase, or specify something just mentioned.                    |
 | etc. / etc                                    | et cetera                | Means "and so forth" or "and other things of the same kind."                                                              |
 | et al. / et al                                | et alia /   et alii      | Means "and others." Commonly used to shorten author lists in academic citations (e.g., Smith et al.).                     |
-| cf.  / cf                                     | confer                   | Means "compare." Used to point a reader toward a contrasting or comparative source.                                       |
+| cf.  / cf                                     | conferatur               | Means "compare." Used to point a reader toward a contrasting or comparative source.                                       |
 | viz. / viz                                    | videlicet                | Means "namely" or "that is to say." Used to introduce a complete, exhaustive list or specification.                       |
 | n/a (not really Latin, but in a similar vein) | vis-à-vis /    vis a vis | French (with Latin roots) and literally means "face-to-face". Used in English to mean "in relation to" or "compared with" |
 | vs. / vs /  v. / v                            | versus                   | Means "against." Used in legal case names or competitive matchups.                                                        |
