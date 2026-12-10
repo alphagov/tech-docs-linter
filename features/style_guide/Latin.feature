@@ -59,6 +59,6 @@ Feature: The style guide says you must not use Latin as we are not in ancient Ro
 #      | id est       | intrepid establishment |
 #      | confer       | conference             |
 #      | eg           | Gregg's steak bake     |
-#      | vs           | remember your gloves   |
+#      | vs           | remember to use divs to divide content   |
 #  so far no examples come to mind of abbreviations with punctuation, but possibly in code blocks that give object notation e.g. user.eg.somethign?
 #  Seems tenuous though
